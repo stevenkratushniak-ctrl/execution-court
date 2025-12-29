@@ -1,0 +1,37 @@
+name: Verification Failure
+description: Report a failure when verifying an Execution Court release
+title: "[VERIFY] "
+labels: ["verification"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Version being verified
+      placeholder: v1.0.0
+    validations:
+      required: true
+
+  - type: textarea
+    id: command
+    attributes:
+      label: Verification Command
+      description: Exact command used
+    validations:
+      required: true
+
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: Full output from verifier
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, shell, Python version
+    validations:
+      required: true
